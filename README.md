@@ -12,6 +12,7 @@ Hello, my name is Neo and I make games, apps, websites, and programs for real-li
 
 #### Tools for creative writing
 - [Magic item generator](https://github.com/Oneo64/MagicItemGenerator)
+- [Runic transcriber](https://github.com/Oneo64/Runic-Transcriber)
 - [Word generator](https://github.com/Oneo64/Word-Generator)
 - [WoW-style translator](https://github.com/Oneo64/WoW-Style-Translator)
   - *Note that this only "translates" input into random gibberish, much like the language system seen in-game.*
