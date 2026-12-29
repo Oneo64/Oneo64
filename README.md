@@ -26,6 +26,6 @@ Hello, my name is Neo and I make games, apps, websites, and programs for real-li
 #### Worldbuilding projects
 - [Aldraheimr](https://github.com/Oneo64/Aldraheimr)
 - [Aldraheimr (2nd Edition)](https://github.com/Oneo64/Aldraheimr2ndEdition)
-- [Ǫgmundr's Darkness](https://github.com/Oneo64/Ogmundrs-Darkness)
+- [Ǫgmundr's Mirk](https://github.com/Oneo64/Ogmundrs-Mirk)
 - [Tales of the Forlorn](https://github.com/Oneo64/Tales-of-the-Forlorn)
 - [Starlattice](https://github.com/Oneo64/Starlattice)
